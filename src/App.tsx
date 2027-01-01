@@ -267,7 +267,7 @@ export default function App() {
                   PostgreSQL Live Analytics
                 </h2>
                 <p className="text-xs text-gray-400">
-                  Rule-based checks + Neon SQL tables (`url_scans`, `flagged_domains`, `scan_rule_hits`)
+                  Rule-based checks + Neon SQL tables (url_scans, flagged_domains, scan_rule_hits)
                 </p>
               </div>
             </div>
