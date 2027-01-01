@@ -38,7 +38,7 @@ export default function Header({ activeTab, setActiveTab }: HeaderProps) {
               </div>
             </div>
             <div>
-              <h1 className="text-lg font-bold gradient-text">PhishGuard AI</h1>
+              <h1 className="text-lg font-bold gradient-text">PhishGuard </h1>
               <div className="flex items-center gap-1">
                 <Activity className="w-3 h-3 text-success-400" />
                 <span className="text-[10px] text-dark-400 uppercase tracking-wider">Active Protection</span>
