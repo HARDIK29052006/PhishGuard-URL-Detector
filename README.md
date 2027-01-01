@@ -1,4 +1,4 @@
-# PhishGuard AI — Rule-Based & PostgreSQL Phishing Detection
+# PhishGuard  — Rule-Based & PostgreSQL Phishing Detection
 
 A full-stack phishing URL analyzer built with **React, Vite, TypeScript, Vercel Serverless Functions, and Neon PostgreSQL**. Every submitted URL is evaluated using deterministic rule-based checks and parameterized SQL lookups, then persisted for live analytics.
 
