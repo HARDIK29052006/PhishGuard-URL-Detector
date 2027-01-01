@@ -95,7 +95,7 @@ export default function URLScanner({ onScanComplete }: URLScannerProps) {
             <span className="text-white"> Websites</span>
           </h2>
           <p className="text-dark-400 max-w-xl mx-auto">
-            Enter any URL below to analyze it with our AI-powered phishing detection engine.
+            Enter any URL below to analyze it with our rule based phishing detection engine.
             Get instant results with detailed threat analysis.
           </p>
         </div>
@@ -210,7 +210,7 @@ export default function URLScanner({ onScanComplete }: URLScannerProps) {
             transition={{ duration: 0.5, ease: 'easeOut' }}
             className="max-w-3xl mx-auto space-y-6"
           >
-            {/* Main Result Card */}
+            {/* Mn Result Card */}
             <div className={`glass-card rounded-2xl overflow-hidden`}>
               <div className={`bg-gradient-to-r ${getRiskBg(result.riskLevel)} p-6 sm:p-8`}>
                 <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
